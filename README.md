@@ -169,7 +169,6 @@ These steps assume you're on Windows (PowerShell). Adjust commands for other she
    Model1/
    ├─ backend/              # FastAPI app and backend services (main_simple.py)
    ├─ frontend/             # React app (Create React App)
-   ├─ chroma_simple/        # local Chroma DB files used by demo indexing
    ├─ uploads/              # example PDF files and uploaded documents
    └─ requirements_simple.txt
    ```
